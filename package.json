@@ -1,0 +1,16 @@
+{
+  "name": "express-crud-api",
+  "version": "1.0.0",
+  "description": "Exploring Express.js using CRUD API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server",
+    "dev": "node --watch --env-file=.env server"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
